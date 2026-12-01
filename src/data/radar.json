@@ -1,16 +1,16 @@
 {
   "meta": {
-    "date": "2026-11-29",
-    "snapshot": "2026-11-29T01:21:01Z；公开证据整理截止；GitHub窗口值采于01:17:31Z；HN固定窗口截至01:17:30Z、互动采于01:17:30Z；其余snapshotAt为整理截止，网页缓存非实时同步",
-    "snapshotAt": "2026-11-29T01:21:01Z",
-    "reportFile": "startup_radar_2026-11-29_zh.md"
+    "date": "2026-12-01",
+    "snapshot": "2026-12-01T01:25:06Z；公开证据整理截止；GitHub三窗与HN互动采于01:18:01Z；其他snapshotAt为整理截止，网页可能使用缓存，非各站同步更新时间",
+    "snapshotAt": "2026-12-01T01:25:06Z",
+    "reportFile": "startup_radar_2026-12-01_zh.md"
   },
   "signals": [
     {
       "source": "GitHub Trending",
       "count": "daily 16 / weekly 15 / monthly 19",
       "type": "技术趋势",
-      "note": "三窗均为Language Any / Spoken Language Any；50条窗口记录、44个去重仓库，精选10个。普通匿名HTTPS 200；网页工具restricted URL是工具路径限制。",
+      "note": "Language Any / Spoken Language Any；三窗50条、去重44仓库，精选10个。网页工具受限，获准普通匿名HTTPS读取均200；窗口增量不能相加。",
       "url": "https://github.com/trending?since=daily",
       "links": [
         [
@@ -22,52 +22,52 @@
           "https://github.com/trending?since=monthly"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:17:31Z"
+      "snapshotAt": "2026-12-01T01:18:01Z"
     },
     {
       "source": "Product Hunt",
-      "count": "当前20项自然发布 / 精选5款并读产品页",
-      "type": "发布",
-      "note": "读取Launching Today并排除Promoted；Dex徽章为11-28，读取日为11-29 UTC。纳入产品更新，不把作者留言的相对时间当发布时间。",
+      "count": "当前26项自然发布 / 精选5款",
+      "type": "产品发布",
+      "note": "读取Launching Today并逐项读产品页，排除Promoted。fastn徽章为11-30，UTC读取日为12-01；包含更新发布，不把作者留言时间当首次上线时间。",
       "url": "https://www.producthunt.com/",
       "links": [
         [
-          "RetainIQ",
-          "https://www.producthunt.com/products/retainiq-2"
+          "Episode",
+          "https://www.producthunt.com/products/episode-2"
         ],
         [
-          "GrayPass",
-          "https://www.producthunt.com/products/graypass"
+          "fastn",
+          "https://www.producthunt.com/products/fastn-ai"
         ],
         [
-          "Dex Telemetry",
-          "https://www.producthunt.com/products/dex-by-exmergo"
+          "Adject 3.0",
+          "https://www.producthunt.com/products/adject"
         ],
         [
-          "Superrelay",
-          "https://www.producthunt.com/products/superrelay"
+          "Rystic",
+          "https://www.producthunt.com/products/rystic"
         ],
         [
-          "Tallhorn",
-          "https://www.producthunt.com/products/tallhorn"
+          "SIGSHIP",
+          "https://www.producthunt.com/products/sigship"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
       "source": "Show HN / Algolia",
-      "count": "1026匹配 / 最新100条 / 精选5个",
+      "count": "1017匹配 / 最新100条 / 精选5个",
       "type": "技术社区",
-      "note": "固定七日11-22T01:17:30Z至11-29T01:17:30Z；精选均为11-28投稿。仅检视最新100条，非全周热度榜；互动值均1—2 points。",
-      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100",
+      "note": "固定七日2026-11-24T01:18:01Z至12-01T01:18:01Z；精选均为11-30投稿。只检视最新100条，非全周热度排名；互动数字为取样时值。",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100",
       "links": [],
-      "snapshotAt": "2026-11-29T01:17:30Z"
+      "snapshotAt": "2026-12-01T01:18:01Z"
     },
     {
       "source": "YC Company Directory",
-      "count": "官方分类目录 + GrayPass公司页",
-      "type": "供给",
-      "note": "总目录无可读正文；分类目录与公司页可读。Fall 2026 / Active是目录字段，不表示今天融资。",
+      "count": "分类目录 + Rystic公司页",
+      "type": "企业供给",
+      "note": "总目录无可读正文，改读官方Developer Tools分类和Rystic页面。Fall 2026 / Active为目录字段，不是今日融资；与PH是同一家公司。",
       "url": "https://www.ycombinator.com/companies/industry/developer-tools",
       "links": [
         [
@@ -75,310 +75,299 @@
           "https://www.ycombinator.com/companies"
         ],
         [
-          "GrayPass",
-          "https://www.ycombinator.com/companies/graypass"
+          "Rystic",
+          "https://www.ycombinator.com/companies/rystic"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
       "source": "YC Requests for Startups",
-      "count": "Winter 2027 / 同版本复核",
-      "type": "投资观点",
-      "note": "关注业务评估、企业自有模型与实体建设融资；保持观点标签，不采用法规或回报预测作已证事实。",
+      "count": "最新可见Winter 2027 / 同版本复核",
+      "type": "投资命题",
+      "note": "本期聚焦本地部署、企业自有模型及工作流评估；仍为上期同版本。投资观点没有转化为本期客户预算或需求事实。",
       "url": "https://www.ycombinator.com/rfs",
       "links": [],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
-      "source": "Crunchbase News",
-      "count": "11-23模型估值研究 / 1条全球市场样本",
+      "source": "Crunchbase News / Madrona",
+      "count": "11-30访谈 + 08-13原始调查",
       "type": "全球市场",
-      "note": "使用公开News；自有估值模型是市场估计，不是成交或新增融资。未访问付费数据库。",
-      "url": "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/",
-      "links": [],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "note": "新增11-30访谈讨论企业AI从试点转生产；150位高管、74%和83%的调查数字源于08-13原文，不能称作11月新调查或实际支出增长。",
+      "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+      "links": [
+        [
+          "原始调查",
+          "https://www.madrona.com/harnessing-enterprise-value-roi-of-ai/"
+        ]
+      ],
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
-      "source": "36氪 / 硬氪",
-      "count": "2条中国融资样本",
+      "source": "36氪 / 投中网",
+      "count": "2条中国融资信号",
       "type": "中国资本",
-      "note": "仓潮11-28原始报道正文可读；大衍11-27采用融资列表，详情页面壳、微信原文不可达。没有交割核验。",
+      "note": "融资列表可读；RhOS用11-30投中网正文补证，高维量芯保留列表23小时前口径。两篇36氪文章返回安全检测页后停止；融资金额未核验交割。",
       "url": "https://pitchhub.36kr.com/financing-flash",
       "links": [
         [
-          "仓潮原始报道",
-          "https://www.36kr.com/p/4081887385817988"
-        ],
-        [
-          "大衍详情（页面壳）",
-          "https://36kr.com/newsflashes/4087357918788233"
+          "RhOS正文",
+          "https://m.chinaventure.com.cn/news/113-20261130-394248.html"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
       "source": "IT桔子",
-      "count": "HTTP 412 / 无记录纳入",
+      "count": "HTTP 412 / 未纳入数据",
       "type": "访问限制",
-      "note": "首页返回412后停止；未登录或绕过验证，改用可读的36氪公开报道。",
+      "note": "公开首页返回412后停止，没有登录或绕过验证；改用36氪公开列表及投中网。",
       "url": "https://www.itjuzi.com/",
       "links": [],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
       "source": "Shopify App Store",
-      "count": "4个可读评论页 / 精选3条主诉",
-      "type": "客户反馈",
-      "note": "读取Subscriptions、Search & Discovery、Bundles、Forms；Flow在网页工具不可达。默认页混合新旧评论，应用整体评级不是单条星级。",
-      "url": "https://apps.shopify.com/shopify-subscriptions/reviews",
+      "count": "4款应用评论页 / 精选3条主诉",
+      "type": "用户反馈",
+      "note": "Forms取11-27评价；Translate & Adapt取10-31评价；Bundles取10-16历史主诉。后两页另读日期排序页；不能把旧评论当今日新投诉。整体评级与单条星级分开。",
+      "url": "https://apps.shopify.com/shopify-forms/reviews",
       "links": [
         [
-          "Search & Discovery",
-          "https://apps.shopify.com/search-and-discovery/reviews"
+          "Translate & Adapt日期排序",
+          "https://apps.shopify.com/translate-and-adapt/reviews?sort_by=newest"
         ],
         [
-          "Bundles",
-          "https://apps.shopify.com/shopify-bundles/reviews"
+          "Bundles日期排序",
+          "https://apps.shopify.com/shopify-bundles/reviews?sort_by=newest"
         ],
         [
-          "Forms",
-          "https://apps.shopify.com/shopify-forms/reviews"
-        ],
-        [
-          "Flow（工具不可达）",
-          "https://apps.shopify.com/shopify-flow/reviews"
+          "Google & YouTube（仅检视）",
+          "https://apps.shopify.com/google/reviews"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     },
     {
-      "source": "PH讨论 / HN作者原文",
-      "count": "3条PH反馈或边界 + 1条作者自建负担",
-      "type": "定性需求与供给边界",
-      "note": "保留相对时间；PH能力提问、厂商答复与作者经历分别标注。T3与P5不算两份独立证据；Likely AI留言不用于需求分。",
-      "url": "https://www.producthunt.com/products/retainiq-2",
+      "source": "PH讨论 / 官方文档 / 项目README",
+      "count": "4条PH诉求或边界 + 原生反证",
+      "type": "需求与可行性",
+      "note": "保留相对留言时间；Rystic重试、fastn修复审批和Shopify自动翻译均有现成能力。排除Likely AI留言及厂商ROI演示数字，不把功能提问当付款。",
+      "url": "https://www.producthunt.com/products/rystic",
       "links": [
         [
-          "客服成本",
-          "https://www.producthunt.com/products/superrelay"
+          "集成维护",
+          "https://www.producthunt.com/products/fastn-ai"
         ],
         [
-          "旧SQL边界",
-          "https://www.producthunt.com/products/dex-by-exmergo"
+          "设计回写",
+          "https://www.producthunt.com/products/episode-2"
         ],
         [
-          "作者工作负担",
-          "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
+          "目录导入",
+          "https://www.producthunt.com/products/adject"
+        ],
+        [
+          "翻译现状",
+          "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
+        ],
+        [
+          "弹窗行为",
+          "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/forms-app/settings/popup"
+        ],
+        [
+          "W3C对话框",
+          "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
+        ],
+        [
+          "PayPal测试分层",
+          "https://developer.paypal.com/api/rest/webhooks/rest/"
         ]
       ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
-    },
-    {
-      "source": "官方文档与项目说明",
-      "count": "订阅合同、主题入口、原生dry run及工具边界复核",
-      "type": "反证与可行性",
-      "note": "Shopify已能改扣款日与商品；合同API有归属边界。Renovate已有dry run但本地模式有限；Aethens没有发现不等于测试完备。",
-      "url": "https://help.shopify.com/en/manual/products/purchase-options/subscriptions/shopify-subscriptions/manage-subscriptions/manage-contracts",
-      "links": [
-        [
-          "合同归属",
-          "https://community.shopify.dev/t/subscription-contracts-create-webhook-not-triggered-for-checkout-created-subscriptions/28167/15"
-        ],
-        [
-          "当前API",
-          "https://shopify.dev/docs/api/admin-graphql/latest/objects/SubscriptionContract"
-        ],
-        [
-          "主题集成",
-          "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/add-subscriptions-to-your-theme"
-        ],
-        [
-          "原生dry run",
-          "https://docs.renovatebot.com/modules/platform/local/"
-        ],
-        [
-          "判题器边界",
-          "https://github.com/beastrog/aethens/blob/main/README.md"
-        ]
-      ],
-      "snapshotAt": "2026-11-29T01:21:01Z"
+      "snapshotAt": "2026-12-01T01:25:06Z"
     }
   ],
   "themes": [
     {
-      "name": "订阅经济性先核对合同、规则和实际扣款",
-      "status": "一位商户损失自述 + 原生边界 + 相邻产品供给",
-      "evidence": "P1报告续订运费差异；L1强调风险账户与结果；官方合同与运费文档区分已有合同、首单和续订。",
-      "summary": "推断：可先做商户批准的差异清单。当前店铺规则未必能追溯改变已承诺价格；没有可读合同就不承诺扣款前自动监控。",
+      "name": "弹窗验收要检查实际交互与应用生成结构",
+      "status": "一位近期商户主诉 + 官方实践 + 技术供给",
+      "evidence": "P1给出命名与焦点问题；T3是静态扫描，G6/G7提供网页指导与调试入口。",
+      "summary": "推断：可交付特定弹窗的复现与复测材料；代码规则检查不能覆盖所有运行时交互，不能承诺平台生成结构一定可由第三方修复。",
       "sources": [
         "Shopify App Store",
-        "Shopify官方文档",
-        "Product Hunt"
-      ],
-      "links": [
-        [
-          "原始主诉",
-          "https://apps.shopify.com/shopify-subscriptions/reviews"
-        ],
-        [
-          "合同归属",
-          "https://community.shopify.dev/t/subscription-contracts-create-webhook-not-triggered-for-checkout-created-subscriptions/28167/15"
-        ],
-        [
-          "首单与续订",
-          "https://help.shopify.com/en/manual/products/purchase-options/subscriptions/considerations"
-        ],
-        [
-          "相邻决策供给",
-          "https://www.producthunt.com/products/retainiq-2"
-        ]
-      ]
-    },
-    {
-      "name": "同一商品在不同入口要有一致的购买计划",
-      "status": "具名故障主诉 + 官方实现要求 + 调试供给",
-      "evidence": "P2区分精选区块与商品页；官方要求表单传递selling plan；G7、G10提供浏览器检查工具。",
-      "summary": "推断：一个主题的入口回归服务比重新做订阅引擎更容易验收。先排查已有主题修复，单店错误不能推出全平台故障。",
-      "sources": [
-        "Shopify App Store",
-        "Shopify开发文档",
+        "W3C APG",
+        "Show HN",
         "GitHub Trending"
       ],
       "links": [
         [
           "商户主诉",
-          "https://apps.shopify.com/shopify-subscriptions/reviews"
+          "https://apps.shopify.com/shopify-forms/reviews"
         ],
         [
-          "主题要求",
-          "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/add-subscriptions-to-your-theme"
+          "对话框实践",
+          "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
         ],
         [
-          "浏览器调试",
+          "静态工具",
+          "https://github.com/AntonioCardenas/unmistakable/blob/main/README.md"
+        ],
+        [
+          "调试工具",
           "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-        ],
-        [
-          "自动化工具",
-          "https://github.com/vercel-labs/agent-browser"
         ]
       ]
     },
     {
-      "name": "变更预览已有工具，客户特定规则仍要验收",
-      "status": "作者自建负担 + 多类技术供给；无独立付款",
-      "evidence": "T3/P5是同一作者；T4显示数据库变更检查，L5默认写入批准，G1关注CI/CD可靠性。",
-      "summary": "推断：只验证一份配置或一次迁移的预期结果。看到日志、批准按钮或锁类型，都不证明远程PR行为、数据结果和生产耗时正确。",
+      "name": "支付API模拟必须标明业务状态与验证边界",
+      "status": "个人问题自述 + 厂商边界 + 原生测试文档",
+      "evidence": "P4询问PayPal异常事件；L4已有重试，L5明确模式扫描不是审计；PayPal区分mock与sandbox事件。",
+      "summary": "推断：服务可围绕一个客户的异常状态验收，而非泛化模拟器。收到HTTP成功、模拟器通过和业务状态正确应分别检查。",
       "sources": [
-        "Show HN",
         "Product Hunt",
-        "GitHub Trending",
-        "Renovate官方文档"
+        "PayPal Developer",
+        "YC Company Directory"
       ],
       "links": [
         [
-          "配置预览",
-          "https://github.com/kwentine/renovate-preview/blob/main/README.md"
+          "个人反馈与答复",
+          "https://www.producthunt.com/products/rystic"
         ],
         [
-          "本地模式限制",
-          "https://docs.renovatebot.com/modules/platform/local/"
+          "原生mock限制",
+          "https://developer.paypal.com/api/rest/webhooks/simulator/"
         ],
         [
-          "数据库影响",
-          "https://github.com/orf/locksmith/blob/main/README.md"
+          "sandbox测试",
+          "https://developer.paypal.com/api/rest/webhooks/rest/"
         ],
         [
-          "写入批准",
-          "https://www.producthunt.com/products/tallhorn"
+          "扫描边界",
+          "https://www.producthunt.com/products/sigship"
         ],
         [
-          "可靠性供给",
-          "https://github.com/Tracer-Cloud/opensre"
+          "同主体供给",
+          "https://www.ycombinator.com/companies/rystic"
         ]
       ]
     },
     {
-      "name": "行动建议需要可追溯的结果和缺失信息",
-      "status": "一人能力诉求 + 厂商已有能力 + 相邻技术供给",
-      "evidence": "P4希望比较历史干预；L1已跟踪结果；L3区分未观察与已修复，T2说明测试通过不等于正确。",
-      "summary": "推断：验证客户自己的历史决策账是否能减少重复试错。各工具关注不同问题，并非多个客户共同验证同一种损失。",
+      "name": "集成修复需要保留客户定制行为",
+      "status": "具名维护负担 + 现有修复供给 + 问卷背景",
+      "evidence": "P5描述API维护负担，L2已有客户版本和审批；M1的原调查强调集成复杂性。T1提供可记录的回归工具形态。",
+      "summary": "推断：剩余切口是客户自己定义的字段和副作用验收。已有厂商检查可能足够，调查及工具发布不算多位付费买家。",
       "sources": [
         "Product Hunt",
         "Show HN",
-        "项目README"
+        "Madrona",
+        "Crunchbase News"
       ],
       "links": [
         [
-          "历史对照诉求",
-          "https://www.producthunt.com/products/retainiq-2"
+          "维护与现成能力",
+          "https://www.producthunt.com/products/fastn-ai"
         ],
         [
-          "数据观察边界",
-          "https://www.producthunt.com/products/dex-by-exmergo"
+          "回归工具",
+          "https://github.com/satchmakua/gatecheck/blob/main/README.md"
         ],
         [
-          "测试判定边界",
-          "https://github.com/beastrog/aethens/blob/main/README.md"
+          "原调查",
+          "https://www.madrona.com/harnessing-enterprise-value-roi-of-ai/"
+        ],
+        [
+          "近期访谈",
+          "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/"
         ]
       ]
     },
     {
-      "name": "迁移费用与行为一致性应分别核算",
-      "status": "一人客服费用主诉 + 现成迁移服务 + 新工具供给",
-      "evidence": "P6抱怨按工单计费；L4已提供迁移；T1只检查导出与已录制场景，G5是本地工作流的相邻供给。",
-      "summary": "推断：仅在客户已经决定迁移时验证一个关键流程的行为。不把客服计费压力等同Pipedream流失，也不把静态导出当作迁移完成。",
+      "name": "商品生成与翻译仍需客户确认的属性真值",
+      "status": "较早质量主诉 + 新发布供给 + 当前原生反证",
+      "evidence": "P2报告译文问题；L3整合目录内容；官方翻译能力已按地区扩展，G8提供结构化审阅的相邻工具。",
+      "summary": "推断：先验证一批商品的品牌术语和关键属性，不再做自动更新翻译按钮。P2未提供原文，尚不能证明数值或材质真的被改错。",
       "sources": [
+        "Shopify App Store",
+        "Shopify Help Center",
         "Product Hunt",
-        "Show HN",
         "GitHub Trending"
       ],
       "links": [
         [
-          "费用与免费迁移反证",
-          "https://www.producthunt.com/products/superrelay"
+          "主诉",
+          "https://apps.shopify.com/translate-and-adapt/reviews?sort_by=newest"
         ],
         [
-          "导出与回放边界",
-          "https://unplugflow.vercel.app/"
+          "现有能力",
+          "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
         ],
         [
-          "本地执行供给",
-          "https://github.com/n8n-io/nod"
+          "目录供给",
+          "https://www.producthunt.com/products/adject"
+        ],
+        [
+          "表格SDK",
+          "https://github.com/dream-num/univer"
         ]
       ]
     },
     {
-      "name": "可验证样本比通用生成能力更稀缺",
-      "status": "一条搜索主诉 + 评测和数据工具供给 + 投资命题",
-      "evidence": "P3缺真实查询样本；T2审查判题器、T5提供本地表格提取；M5关注把业务工作流变成评估。",
-      "summary": "推断：先获取授权样本与业务裁决规则，再谈工具。中国数据与硬件融资显示资本投入，不证明小团队已拿到可售数据或评测预算。",
+      "name": "端侧模型的选型指标与上线回滚是两件事",
+      "status": "两项社区供给 + 推理工具 + 投资观点；无买家验证",
+      "evidence": "T5划定测量边界，T4提供分批发布，G2是推理工具；M5表达本地部署兴趣。",
+      "summary": "推断：小团队可先对客户已有设备做一项任务的选型验证。速度不等于准确率或功耗，手机机群不等于隔离网络；不能承诺一套工具覆盖全部硬件。",
       "sources": [
-        "Shopify App Store",
         "Show HN",
-        "YC Requests for Startups",
-        "36氪"
+        "项目README",
+        "GitHub Trending",
+        "YC Requests for Startups"
       ],
       "links": [
         [
-          "搜索主诉",
-          "https://apps.shopify.com/search-and-discovery/reviews"
+          "测量边界",
+          "https://github.com/anguoyang/rk-bench/blob/main/README.md"
         ],
         [
-          "评测工具",
-          "https://github.com/beastrog/aethens/blob/main/README.md"
+          "发布工具",
+          "https://fleetml.dev/"
         ],
         [
-          "本地抽取",
-          "https://github.com/vitali84/pdf-to-csv-table-extactor/blob/master/README.md"
+          "推理供给",
+          "https://github.com/openvinotoolkit/openvino"
         ],
         [
           "投资命题",
           "https://www.ycombinator.com/rfs"
+        ]
+      ]
+    },
+    {
+      "name": "前端检查从视觉规则延伸到卸载后的资源残留",
+      "status": "技术供给共振；无独立客户损失",
+      "evidence": "T2关注跨容器残留，T3/G10提供界面质量检查，G7能接入浏览器调试；问题类别不同。",
+      "summary": "推断：可以先复现一条页面切换路径的资源变化。静态漂亮、自动热修补或演示计算器都不是客户可验收的性能改善。",
+      "sources": [
+        "Show HN",
+        "GitHub Trending",
+        "项目官网"
+      ],
+      "links": [
+        [
+          "运行时供给",
+          "https://federationpulse.monryte.com/"
         ],
         [
-          "中国资本背景",
-          "https://pitchhub.36kr.com/financing-flash"
+          "静态供给",
+          "https://github.com/AntonioCardenas/unmistakable/blob/main/README.md"
+        ],
+        [
+          "界面指导",
+          "https://github.com/pbakaus/impeccable"
+        ],
+        [
+          "浏览器调试",
+          "https://github.com/ChromeDevTools/chrome-devtools-mcp"
         ]
       ]
     }
@@ -387,13 +376,47 @@
     "launches": [
       {
         "id": "L1",
-        "name": "RetainIQ",
+        "name": "Episode",
+        "source": "Product Hunt",
+        "metric": "12-01 UTC所见Launching Today",
+        "category": "营销页面与实验",
+        "signal": "厂商将设计导入、可视编辑和实验串联；答复称可按CRM阶段衡量结果，但不把编辑同步回Figma。未验证转化提升，基本归因功能已有供给。",
+        "url": "https://www.producthunt.com/products/episode-2",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "当前发布；厂商自述与能力边界",
+        "links": [
+          [
+            "当前列表",
+            "https://www.producthunt.com/"
+          ]
+        ]
+      },
+      {
+        "id": "L2",
+        "name": "fastn",
+        "source": "Product Hunt",
+        "metric": "12-01 UTC读取；徽章11-30；第2次发布",
+        "category": "客户可定制的SaaS集成",
+        "signal": "作者称客户修改保留独立版本，API变更后可生成修复并等待团队批准。版本隔离及检查效果未独立测试；不是市场缺少审批按钮。",
+        "url": "https://www.producthunt.com/products/fastn-ai",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "当前更新发布；厂商说明",
+        "links": [
+          [
+            "当前列表",
+            "https://www.producthunt.com/"
+          ]
+        ]
+      },
+      {
+        "id": "L3",
+        "name": "Adject 3.0",
         "source": "Product Hunt / 官网",
-        "metric": "11-29 UTC所见Launching Today；作者称为既有产品更新",
-        "category": "续费决策与失败付款优先级",
-        "signal": "按风险、证据和置信度安排账户行动；作者已称支持结果追踪，不能把新增机会定义为从零补一个结果日志。尚未验证留存改善。",
-        "url": "https://www.producthunt.com/products/retainiq-2",
-        "snapshotAt": "2026-11-29T01:21:01Z",
+        "metric": "12-01 UTC所见Launching Today；既有产品更新",
+        "category": "商品目录、属性与渠道内容",
+        "signal": "本次定位从商品图片延伸到目录和渠道内容；作者称支持CSV等导入、建议来源及人工批准，目前不能直接由网站URL生成目录。",
+        "url": "https://www.producthunt.com/products/adject",
+        "snapshotAt": "2026-12-01T01:25:06Z",
         "evidenceType": "当前更新发布；厂商自述",
         "links": [
           [
@@ -401,80 +424,46 @@
             "https://www.producthunt.com/"
           ],
           [
-            "默认人工控制与示例数据",
-            "https://www.retainiqplatform.com/"
-          ]
-        ]
-      },
-      {
-        "id": "L2",
-        "name": "GrayPass",
-        "source": "Product Hunt / YC Company Directory",
-        "metric": "11-29 UTC所见Launching Today；目录Fall 2026 / Active",
-        "category": "敏感操作前的身份确认",
-        "signal": "以身份、设备和会话行为返回允许、复核、等待或拒绝；YC说明最终由接入应用执行决策，产品展示不是安全效果认证。",
-        "url": "https://www.producthunt.com/products/graypass",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "当前发布；公司自述及官方目录字段",
-        "links": [
-          [
-            "当前列表",
-            "https://www.producthunt.com/"
-          ],
-          [
-            "执行责任边界",
-            "https://www.ycombinator.com/companies/graypass"
-          ]
-        ]
-      },
-      {
-        "id": "L3",
-        "name": "Dex Telemetry",
-        "source": "Product Hunt",
-        "metric": "11-29 UTC读取；徽章11-28；Dex第3次发布",
-        "category": "分析管线可观测性",
-        "signal": "本次更新在dbt与Elementary之上提供声明驱动检查、跨次运行事件及影响范围；作者区分未观察到检查与已经修复。未复跑其基准。",
-        "url": "https://www.producthunt.com/products/dex-by-exmergo",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "当前更新发布；厂商答复",
-        "links": [
-          [
-            "当前列表",
-            "https://www.producthunt.com/"
+            "官网",
+            "https://www.adject.ai/"
           ]
         ]
       },
       {
         "id": "L4",
-        "name": "Superrelay",
-        "source": "Product Hunt / 官网",
-        "metric": "11-29 UTC所见Launching Today；包含既有产品本次发布",
-        "category": "多产品客服与工具迁移",
-        "signal": "聚合多渠道支持并向编码工具提供对话；作者已提供迁移服务和草稿模式。撤回窗口是发送前暂存，不代表发出后仍能撤回。",
-        "url": "https://www.producthunt.com/products/superrelay",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "当前发布；厂商说明与答复",
+        "name": "Rystic",
+        "source": "Product Hunt / YC / 官方文档",
+        "metric": "12-01 UTC所见Launching Today",
+        "category": "有状态API模拟",
+        "signal": "在本地或CI中构造API状态；官方文档已有webhook投递与重试机制，作者表示PayPal模拟暂缺争议流程。模拟一致性和覆盖范围仍需逐场景核对。",
+        "url": "https://www.producthunt.com/products/rystic",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "当前发布；作者答复及文档，未运行",
         "links": [
           [
             "当前列表",
             "https://www.producthunt.com/"
           ],
           [
-            "官网",
-            "https://superrelay.com/"
+            "webhook文档",
+            "https://www.rystic.ai/docs/webhooks"
+          ],
+          [
+            "YC公司页",
+            "https://www.ycombinator.com/companies/rystic"
           ]
         ]
       },
       {
         "id": "L5",
-        "name": "Tallhorn",
+        "name": "SIGSHIP",
         "source": "Product Hunt",
-        "metric": "11-29 UTC所见Launching Today",
-        "category": "MongoDB桌面操作与代理写入批准",
-        "signal": "提供文档浏览、查询和逐阶段管线预览；代理写入默认等待批准。批准界面与数据变更正确性仍需分别验证，未安装或连接数据库。",
-        "url": "https://www.producthunt.com/products/tallhorn",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "当前发布；厂商自述",
+        "metric": "12-01 UTC所见Launching Today",
+        "category": "上线前模式检查",
+        "signal": "作者说明以本地模式检查发现常见配置问题，并明确GO仅表示这些检查未阻断，可能误报和漏报，不是安全审计。未运行检查器。",
+        "url": "https://www.producthunt.com/products/sigship",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "当前发布；厂商明确限制",
         "links": [
           [
             "当前列表",
@@ -486,129 +475,121 @@
     "technical": [
       {
         "id": "T1",
-        "name": "UnplugFlow",
-        "source": "Show HN / Algolia + 项目一手说明",
-        "metric": "投稿2026-11-28T19:55:02Z；2 points / 0 comments；采于2026-11-29T01:17:30Z",
-        "category": "工作流导出与迁移验收",
-        "signal": "浏览器本地检查Pipedream导出中的依赖，并展示输入与效果对比。页面明示静态检查不执行流程、不验证实时凭证；示例仅覆盖所测场景，报告没有签名认证。",
-        "url": "https://news.ycombinator.com/item?id=50681408",
-        "snapshotAt": "2026-11-29T01:17:30Z",
-        "evidenceType": "七日内投稿；作者说明，未运行",
+        "name": "Gatecheck",
+        "source": "Show HN / Algolia + 一手项目说明",
+        "metric": "投稿2026-11-30T20:47:49Z；1 points / 0 comments；采于2026-12-01T01:18:01Z",
+        "category": "轻量评测与CI回归",
+        "signal": "作者将YAML任务、代码检查或模型判定、成本和延迟放入小型评测工具，支持记录回放。示例还暴露任务描述不足；未独立复跑，回放不测试新模型表现。",
+        "url": "https://news.ycombinator.com/item?id=50706105",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "七日内展示；作者或厂商说明，未运行",
         "links": [
           [
             "项目说明",
-            "https://unplugflow.vercel.app/"
+            "https://github.com/satchmakua/gatecheck/blob/main/README.md"
           ],
           [
             "固定七日查询",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
+            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100"
           ]
         ],
-        "createdAt": "2026-11-28T19:55:02Z",
-        "points": 2,
+        "createdAt": "2026-11-30T20:47:49Z",
+        "points": 1,
         "comments": 0
       },
       {
         "id": "T2",
-        "name": "Aethens",
-        "source": "Show HN / Algolia + 项目一手说明",
-        "metric": "投稿2026-11-28T18:59:21Z；2 points / 0 comments；采于2026-11-29T01:17:30Z",
-        "category": "编码评测的判题器检查",
-        "signal": "在容器中探查测试误接收、误拒绝、顺序和波动问题。首版面向Python；作者明示无发现不证明判题完备，本期未独立复跑公开结果。",
-        "url": "https://news.ycombinator.com/item?id=50680863",
-        "snapshotAt": "2026-11-29T01:17:30Z",
-        "evidenceType": "七日内投稿；作者说明，未运行",
+        "name": "FederationPulse",
+        "source": "Show HN / Algolia + 一手项目说明",
+        "metric": "投稿2026-11-30T21:06:11Z；1 points / 0 comments；采于2026-12-01T01:18:01Z",
+        "category": "微前端卸载与内存诊断",
+        "signal": "产品页展示跨容器监听器、DOM和共享依赖诊断及CI检查。页面中的泄漏数、节省金额及修补效果是演示或厂商声明，不是已验证客户结果。",
+        "url": "https://news.ycombinator.com/item?id=50706343",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "七日内展示；作者或厂商说明，未运行",
         "links": [
           [
             "项目说明",
-            "https://github.com/beastrog/aethens/blob/main/README.md"
+            "https://federationpulse.monryte.com/"
           ],
           [
             "固定七日查询",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
+            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100"
           ]
         ],
-        "createdAt": "2026-11-28T18:59:21Z",
-        "points": 2,
+        "createdAt": "2026-11-30T21:06:11Z",
+        "points": 1,
         "comments": 0
       },
       {
         "id": "T3",
-        "name": "renovate-preview",
-        "source": "Show HN / Algolia + 项目一手说明",
-        "metric": "投稿2026-11-28T15:06:45Z；1 points / 0 comments；采于2026-11-29T01:17:30Z",
-        "category": "依赖升级配置预览",
-        "signal": "把Renovate dry run整理为表格、JSON或HTML；作者描述自己反复调配置和读日志的负担。已有官方dry run；本地模式不能承诺远程分支及PR行为完全等价。",
-        "url": "https://news.ycombinator.com/item?id=50678418",
-        "snapshotAt": "2026-11-29T01:17:30Z",
-        "evidenceType": "七日内投稿；作者说明，未运行",
+        "name": "Unmistakable",
+        "source": "Show HN / Algolia + 一手项目说明",
+        "metric": "投稿2026-11-30T18:20:57Z；2 points / 0 comments；采于2026-12-01T01:18:01Z",
+        "category": "前端静态质量检查",
+        "signal": "README提供离线规则扫描及SARIF输出，涉及视觉、文案与可访问性。静态规则清零不能证明运行时焦点、第三方弹窗或转化行为正确。",
+        "url": "https://news.ycombinator.com/item?id=50703688",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "七日内展示；作者或厂商说明，未运行",
         "links": [
           [
             "项目说明",
-            "https://github.com/kwentine/renovate-preview/blob/main/README.md"
+            "https://github.com/AntonioCardenas/unmistakable/blob/main/README.md"
           ],
           [
             "固定七日查询",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
-          ],
-          [
-            "官方本地模式边界",
-            "https://docs.renovatebot.com/modules/platform/local/"
+            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100"
           ]
         ],
-        "createdAt": "2026-11-28T15:06:45Z",
-        "points": 1,
+        "createdAt": "2026-11-30T18:20:57Z",
+        "points": 2,
         "comments": 0
       },
       {
         "id": "T4",
-        "name": "Locksmith",
-        "source": "Show HN / Algolia + 项目一手说明",
-        "metric": "投稿2026-11-28T14:50:12Z；1 points / 0 comments；采于2026-11-29T01:17:30Z",
-        "category": "PostgreSQL迁移影响检查",
-        "signal": "近期HN展示浏览器锁检查器；公开页面可读标题为WASM版，既有CLI文档列锁、表重写与对象变更。未运行浏览器，锁类型不等于生产阻塞时长。",
-        "url": "https://news.ycombinator.com/item?id=50678252",
-        "snapshotAt": "2026-11-29T01:17:30Z",
-        "evidenceType": "七日内投稿；作者说明，未运行",
+        "name": "FleetML",
+        "source": "Show HN / Algolia + 一手项目说明",
+        "metric": "投稿2026-11-30T16:56:19Z；2 points / 0 comments；采于2026-12-01T01:18:01Z",
+        "category": "端侧模型分批发布",
+        "signal": "作者提供分批发布、健康门槛与回滚；演示使用模拟设备，页面标示版本在10-29发布。11-30是HN展示日；不是新建项目，也未验证真实机群。",
+        "url": "https://news.ycombinator.com/item?id=50702360",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "七日内展示；作者或厂商说明，未运行",
         "links": [
           [
             "项目说明",
-            "https://github.com/orf/locksmith/blob/main/README.md"
+            "https://fleetml.dev/"
           ],
           [
             "固定七日查询",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
-          ],
-          [
-            "浏览器展示",
-            "https://orf.github.io/locksmith/"
+            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100"
           ]
         ],
-        "createdAt": "2026-11-28T14:50:12Z",
-        "points": 1,
+        "createdAt": "2026-11-30T16:56:19Z",
+        "points": 2,
         "comments": 0
       },
       {
         "id": "T5",
-        "name": "PDF & Image to CSV Table Extractor",
-        "source": "Show HN / Algolia + 项目一手说明",
-        "metric": "投稿2026-11-28T11:12:16Z；1 points / 0 comments；采于2026-11-29T01:17:30Z",
-        "category": "本地表格抽取",
-        "signal": "原生文本与OCR两路处理并按结构合并表格；离线使用以事先缓存语言模型为前提。本期未测试漏行、列错配或作者速度数字。",
-        "url": "https://news.ycombinator.com/item?id=50676555",
-        "snapshotAt": "2026-11-29T01:17:30Z",
-        "evidenceType": "七日内投稿；作者说明，未运行",
+        "name": "rk-bench",
+        "source": "Show HN / Algolia + 一手项目说明",
+        "metric": "投稿2026-11-30T14:49:11Z；1 points / 0 comments；采于2026-12-01T01:18:01Z",
+        "category": "边缘NPU测量",
+        "signal": "作者区分运行时计数器、按图推导与端到端测量，并保留失败或UNKNOWN；README明确不评估准确率、功耗或转换。未独立复测，不混排不同芯片口径。",
+        "url": "https://news.ycombinator.com/item?id=50700534",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "七日内展示；作者或厂商说明，未运行",
         "links": [
           [
             "项目说明",
-            "https://github.com/vitali84/pdf-to-csv-table-extactor/blob/master/README.md"
+            "https://github.com/anguoyang/rk-bench/blob/main/README.md"
           ],
           [
             "固定七日查询",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
+            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795483081%2Ccreated_at_i%3C%3D1796087881&hitsPerPage=100"
           ]
         ],
-        "createdAt": "2026-11-28T11:12:16Z",
+        "createdAt": "2026-11-30T14:49:11Z",
         "points": 1,
         "comments": 0
       }
@@ -616,14 +597,14 @@
     "github": [
       {
         "id": "G1",
-        "name": "Tracer-Cloud/opensre",
+        "name": "HKUDS/CLI-Anything",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "daily +272 stars",
-        "category": "CI/CD可靠性",
-        "signal": "榜单定位为CI/CD可靠性代理；可作配置验收的相邻供给，不代表事故减少已获验证。",
-        "url": "https://github.com/Tracer-Cloud/opensre",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "daily +723 stars",
+        "category": "软件CLI接入",
+        "signal": "榜单描述将软件能力接入命令行供代理调用；只是供给线索，不推断所有应用都能可靠自动化。",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "daily榜",
@@ -631,22 +612,22 @@
           ]
         ],
         "windowStars": {
-          "daily": 272
+          "daily": 723
         },
         "windowSnapshotAt": {
-          "daily": "2026-11-29T01:17:31Z"
+          "daily": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G2",
-        "name": "nginx/nginx",
+        "name": "openvinotoolkit/openvino",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "daily +135 stars",
-        "category": "基础网络服务",
-        "signal": "官方NGINX开源仓库进入日榜；关注基础服务仍有采用热度，不从单日Stars推导新市场。",
-        "url": "https://github.com/nginx/nginx",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "daily +143 stars",
+        "category": "推理优化与部署",
+        "signal": "开源推理优化及部署工具入日榜；并不证明其支持本期rk-bench所测芯片或客户的模型。",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "daily榜",
@@ -654,45 +635,57 @@
           ]
         ],
         "windowStars": {
-          "daily": 135
+          "daily": 143
         },
         "windowSnapshotAt": {
-          "daily": "2026-11-29T01:17:31Z"
+          "daily": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G3",
-        "name": "mjmirza/app-store-compliance",
+        "name": "google-labs-code/stitch-skills",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "daily +908 stars",
-        "category": "应用上架前检查",
-        "signal": "项目描述提供商店拒绝模式与提交前检查；未验证条目适用性，不采用其法规数字作法律结论。",
-        "url": "https://github.com/mjmirza/app-store-compliance",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "daily +571 stars；weekly +2555 stars；monthly +6043 stars",
+        "category": "设计工具集成",
+        "signal": "三窗均出现的技能库面向Stitch MCP；跨窗重复不是三组独立用户，生成供给不等于页面验收。",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "daily榜",
             "https://github.com/trending?since=daily"
+          ],
+          [
+            "weekly榜",
+            "https://github.com/trending?since=weekly"
+          ],
+          [
+            "monthly榜",
+            "https://github.com/trending?since=monthly"
           ]
         ],
         "windowStars": {
-          "daily": 908
+          "daily": 571,
+          "weekly": 2555,
+          "monthly": 6043
         },
         "windowSnapshotAt": {
-          "daily": "2026-11-29T01:17:31Z"
+          "daily": "2026-12-01T01:18:01Z",
+          "weekly": "2026-12-01T01:18:01Z",
+          "monthly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G4",
-        "name": "cursor/plugins",
+        "name": "cathrynlavery/diagram-design",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "daily +215 stars",
-        "category": "代理插件规范",
-        "signal": "保留上期仓库并重读日榜，项目定位仍为Cursor插件规范与官方插件；Stars是滚动窗口指标。",
-        "url": "https://github.com/cursor/plugins",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "daily +683 stars",
+        "category": "代码生成图示",
+        "signal": "项目描述以HTML和SVG交付图示；展示可编辑视觉产物的供给，不证明企业采购。",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "daily榜",
@@ -700,45 +693,51 @@
           ]
         ],
         "windowStars": {
-          "daily": 215
+          "daily": 683
         },
         "windowSnapshotAt": {
-          "daily": "2026-11-29T01:17:31Z"
+          "daily": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G5",
-        "name": "n8n-io/nod",
+        "name": "backnotprop/plannotator",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "weekly +1695 stars",
-        "category": "本地工作流执行",
-        "signal": "项目自述在用户机器上运行、使用自选模型并在行动前询问；不把介绍等同可靠执行或供应商迁移能力。",
-        "url": "https://github.com/n8n-io/nod",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "weekly +1258 stars；monthly +6094 stars",
+        "category": "代理计划与代码反馈",
+        "signal": "周月榜提供计划、批注与审阅工作区；保留人工决策位置，但是否改善实际交付尚未测试。",
+        "url": "https://github.com/backnotprop/plannotator",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "weekly榜",
             "https://github.com/trending?since=weekly"
+          ],
+          [
+            "monthly榜",
+            "https://github.com/trending?since=monthly"
           ]
         ],
         "windowStars": {
-          "weekly": 1695
+          "weekly": 1258,
+          "monthly": 6094
         },
         "windowSnapshotAt": {
-          "weekly": "2026-11-29T01:17:31Z"
+          "weekly": "2026-12-01T01:18:01Z",
+          "monthly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G6",
-        "name": "alibaba/open-code-review",
+        "name": "GoogleChrome/modern-web-guidance-src",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "weekly +2117 stars",
-        "category": "混合代码审阅",
-        "signal": "榜单描述组合确定性管线与模型审阅；未验证宣传中的规模、安全性或误报率。",
-        "url": "https://github.com/alibaba/open-code-review",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "weekly +1547 stars",
+        "category": "现代网页实践",
+        "signal": "仓库给编码工具提供网页实践知识；说明基本指导已有供给，不能替代客户的运行时检查。",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "weekly榜",
@@ -746,22 +745,22 @@
           ]
         ],
         "windowStars": {
-          "weekly": 2117
+          "weekly": 1547
         },
         "windowSnapshotAt": {
-          "weekly": "2026-11-29T01:17:31Z"
+          "weekly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G7",
         "name": "ChromeDevTools/chrome-devtools-mcp",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "weekly +1105 stars",
-        "category": "浏览器调试接入",
-        "signal": "项目定位为给编码工具接入Chrome DevTools；能检查页面不证明订阅路径已经通过业务验收。",
+        "metric": "weekly +1006 stars",
+        "category": "浏览器调试",
+        "signal": "上期保留项，重新读取周榜值；可作运行时诊断工具候选，未执行浏览器检查。",
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "weekly榜",
@@ -769,51 +768,45 @@
           ]
         ],
         "windowStars": {
-          "weekly": 1105
+          "weekly": 1006
         },
         "windowSnapshotAt": {
-          "weekly": "2026-11-29T01:17:31Z"
+          "weekly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G8",
-        "name": "kajisho5/ffmpeg-skill",
+        "name": "dream-num/univer",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "weekly +3065 stars；monthly +9025 stars",
-        "category": "本地视频处理",
-        "signal": "周月均入榜，描述以FFmpeg工具和MCP提供本地编辑；不累加两个窗口，不据此认定用户拒绝付费。",
-        "url": "https://github.com/kajisho5/ffmpeg-skill",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "weekly +975 stars",
+        "category": "表格与文档SDK",
+        "signal": "榜单定位为提供编辑、计算、协作和文件处理的SDK；可用于结构化审阅，但没有本期目录买家证据。",
+        "url": "https://github.com/dream-num/univer",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "weekly榜",
             "https://github.com/trending?since=weekly"
-          ],
-          [
-            "monthly榜",
-            "https://github.com/trending?since=monthly"
           ]
         ],
         "windowStars": {
-          "weekly": 3065,
-          "monthly": 9025
+          "weekly": 975
         },
         "windowSnapshotAt": {
-          "weekly": "2026-11-29T01:17:31Z",
-          "monthly": "2026-11-29T01:17:31Z"
+          "weekly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G9",
-        "name": "anthropics/skills",
+        "name": "cloudflare/security-audit-skill",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "monthly +17984 stars",
-        "category": "可复用代理技能",
-        "signal": "官方公共技能仓库进入月榜；说明通用集成供给成熟，具体行业流程仍需单独取证。",
-        "url": "https://github.com/anthropics/skills",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "monthly +26065 stars",
+        "category": "安全审阅供给",
+        "signal": "榜单自述提供多阶段审查及机器可读发现；未独立核验效果，不把月榜热度写成安全认证。",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "monthly榜",
@@ -821,22 +814,22 @@
           ]
         ],
         "windowStars": {
-          "monthly": 17984
+          "monthly": 26065
         },
         "windowSnapshotAt": {
-          "monthly": "2026-11-29T01:17:31Z"
+          "monthly": "2026-12-01T01:18:01Z"
         }
       },
       {
         "id": "G10",
-        "name": "vercel-labs/agent-browser",
+        "name": "pbakaus/impeccable",
         "source": "GitHub Trending · Language Any / Spoken Language Any",
-        "metric": "monthly +9856 stars",
-        "category": "浏览器自动化",
-        "signal": "月榜项目定位为代理浏览器CLI；可作为测试工具候选，未运行、不推断业务流程成功率。",
-        "url": "https://github.com/vercel-labs/agent-browser",
-        "snapshotAt": "2026-11-29T01:17:31Z",
-        "evidenceType": "榜单窗口增量和仓库描述；非总Stars或需求",
+        "metric": "monthly +22149 stars",
+        "category": "界面审阅与设计指导",
+        "signal": "描述覆盖设计调整、批评与审阅；通用界面质量工具已有供应，机会应落到业务特定验收。",
+        "url": "https://github.com/pbakaus/impeccable",
+        "snapshotAt": "2026-12-01T01:18:01Z",
+        "evidenceType": "榜单窗口增量及仓库描述；非总Stars或需求",
         "links": [
           [
             "monthly榜",
@@ -844,519 +837,476 @@
           ]
         ],
         "windowStars": {
-          "monthly": 9856
+          "monthly": 22149
         },
         "windowSnapshotAt": {
-          "monthly": "2026-11-29T01:17:31Z"
+          "monthly": "2026-12-01T01:18:01Z"
         }
       }
     ],
     "market": [
       {
         "id": "M1",
-        "name": "Crunchbase：模型估值与融资价格的差异",
-        "source": "Crunchbase News",
-        "metric": "2026-11-23研究；上一轮估值合计约$9T，模型估算约$11T",
-        "category": "全球私人市场观察",
-        "signal": "报道比较独角兽榜单的上一轮融资估值与自有模型估值。差额来自估算，不是新融资流入、可成交价格或已实现回报。",
-        "url": "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "平台自有模型研究；非融资公告",
-        "links": [],
-        "reportedDate": "2026-11-23",
-        "capitalIntensity": "市场背景；不能作为小团队采购需求或估值依据"
+        "name": "企业AI预算意向与试点转生产之间的落差",
+        "source": "Crunchbase News / Madrona",
+        "metric": "访谈2026-11-30；原调查2026-08-13；150位高管；74%预期增预算、83%称不足半数试点转生产",
+        "category": "全球企业采购观察",
+        "signal": "当前访谈重提旧调查，原文将集成复杂性列为试点转化障碍之首。属于问卷自述和投资方解读，不是全市场代表样本、实际新增支出或11月新融资。",
+        "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "当前报道 + 较早原始调查；非交易数据",
+        "links": [
+          [
+            "原始日期与口径",
+            "https://www.madrona.com/harnessing-enterprise-value-roi-of-ai/"
+          ]
+        ],
+        "reportedDate": "2026-11-30",
+        "underlyingSourceDate": "2026-08-13",
+        "capitalIntensity": "调查背景；不能直接换算小团队可获得的订单"
       },
       {
         "id": "M2",
-        "name": "仓潮科技：近海无人作业融资",
-        "source": "36氪 / 硬氪原始报道",
-        "metric": "报道2026-11-28；数千万元天使++轮；沿用原文金额",
-        "category": "中国水面智能驾驶",
-        "signal": "报道指兴证资本与高华科技联合投资，资金投向近海场景、技术研发和认证等。未取得交割材料，客户数及技术效果宣传未作独立事实采用。",
-        "url": "https://www.36kr.com/p/4081887385817988",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "媒体融资报道；非交割核验",
+        "name": "RhOS：物理直觉模型与具身数据基础设施",
+        "source": "36氪融资列表 / 投中网",
+        "metric": "报道2026-11-30；天使轮与Pre-A轮合计数亿元",
+        "category": "中国具身智能",
+        "signal": "投中网报道两轮分别由元璟资本、蚂蚁集团领投，资金用于模型、数据基础设施及验证。与36氪可能来自同一公告，不算两笔融资；未核验交割或技术成本宣传。",
+        "url": "https://m.chinaventure.com.cn/news/113-20261130-394248.html",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "媒体融资报道；无交割材料",
         "links": [
           [
-            "36氪融资列表",
+            "36氪列表",
             "https://pitchhub.36kr.com/financing-flash"
           ]
         ],
-        "reportedDate": "2026-11-28",
-        "capitalIntensity": "高；船舶、海试、认证和长期部署"
+        "reportedDate": "2026-11-30",
+        "capitalIntensity": "高；模型研发、实体数据采集和场景投入，不适合两周造整个平台"
       },
       {
         "id": "M3",
-        "name": "大衍科技：触觉数据与产线建设",
+        "name": "高维量芯（QubeChip）：专用量子计算芯片交付",
         "source": "36氪融资快报",
-        "metric": "列表2026-11-27；数千万元Pre-A轮；未补写币种",
-        "category": "中国具身智能基础设施",
-        "signal": "列表称赛智伯乐领投，资金用于数据中心及触觉手套产线。详情页仅有页面壳，微信原文不可达；保留为媒体列表证据。",
+        "metric": "12-01读取；列表显示23小时前；首轮数千万元",
+        "category": "中国量子计算",
+        "signal": "可读列表称国富量子领投，资金用于订单锁定、流片厂商绑定及首轮交付。保留原文金额，不补写未展示的币种；未确认交割、客户验收或订单收入。",
         "url": "https://pitchhub.36kr.com/financing-flash",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "可读媒体列表；缺可读一手公告",
-        "links": [
-          [
-            "详情页（页面壳）",
-            "https://36kr.com/newsflashes/4087357918788233"
-          ]
-        ],
-        "reportedDate": "2026-11-27",
-        "capitalIntensity": "高；采集硬件、产线与数据中心"
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "可读媒体列表；缺独立一手公告",
+        "links": [],
+        "reportedRelative": "23小时前（12-01 UTC取读）",
+        "capitalIntensity": "高；芯片流片与交付链，不列为小团队软件MVP"
       },
       {
         "id": "M4",
-        "name": "GrayPass：动作前确认已有企业供给",
+        "name": "Rystic：模拟测试已有专业创业公司",
         "source": "YC Company Directory",
-        "metric": "11-29复核；Fall 2026 / Active",
-        "category": "身份与授权供给",
-        "signal": "目录说明短期签名证明绑定具体动作和应用，接入方负责执行决策。PH与YC介绍属于同一公司，不算两份独立需求。",
-        "url": "https://www.ycombinator.com/companies/graypass",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "官方目录状态 + 公司自述；非新融资",
+        "metric": "12-01复核；Fall 2026 / Active",
+        "category": "测试基础设施供给",
+        "signal": "目录将有状态API、可控时钟与故障注入作为产品定位；与本期PH发布是同一主体。说明竞争供给存在，不证明独立客户采购或新一轮融资。",
+        "url": "https://www.ycombinator.com/companies/rystic",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "官方目录 + 企业自述；非新融资",
         "links": [
           [
             "发布页",
-            "https://www.producthunt.com/products/graypass"
+            "https://www.producthunt.com/products/rystic"
           ],
           [
-            "公司目录",
-            "https://www.ycombinator.com/companies"
+            "开发工具目录",
+            "https://www.ycombinator.com/companies/industry/developer-tools"
           ]
         ],
-        "capitalIntensity": "中；企业权限集成与采购周期；通用身份平台竞争较强"
+        "capitalIntensity": "中；长期维护多供应商语义，单一客户验收服务可低资本验证"
       },
       {
         "id": "M5",
-        "name": "YC Winter 2027：业务评估与实体投入",
+        "name": "YC Winter 2027：本地部署与企业自有模型",
         "source": "YC Requests for Startups",
-        "metric": "11-29复核；最新可见仍为Winter 2027",
-        "category": "投资方研究命题",
-        "signal": "本期侧读Own Your Intelligence与实体建设融资命题：业务评估、数据与持续改进可作为工具服务切口；没有新版本证据，也没有客户订单。",
+        "metric": "12-01复核；最新可见仍为Winter 2027",
+        "category": "投资研究命题",
+        "signal": "AI for the Air-Gapped Economy与Own Your Intelligence强调本地部署、业务评估和持续改进。本期侧重点变化不等于RFS新版本，未将其中规模与回报判断当需求。",
         "url": "https://www.ycombinator.com/rfs",
-        "snapshotAt": "2026-11-29T01:21:01Z",
+        "snapshotAt": "2026-12-01T01:25:06Z",
         "evidenceType": "投资观点；与上期同版本",
         "links": [],
-        "capitalIntensity": "评估服务可低资本起步；基础模型、融资资产、机器人及机群属高资本"
+        "capitalIntensity": "验证服务可低至中资本起步；基础模型、机群与数据中心为高资本"
       }
     ],
     "pain": [
       {
         "id": "P1",
-        "name": "Totem Eco：订阅减量后仍沿用免运费",
+        "name": "Nature's Pure Edge：Forms弹窗存在嵌套对话框与命名问题",
         "source": "Shopify App Store",
-        "metric": "评论2026-11-04；Subscriptions整体3.8 / 929评",
-        "category": "续订费用差异",
-        "signal": "商户称订阅减量跌破门槛后仍免运费，差异到扣款后才被发现。是损失自述，未核验账单；现行运费规则不自动等于既有合同可改价。",
-        "url": "https://apps.shopify.com/shopify-subscriptions/reviews",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "近期具名商户主诉；未复现",
+        "metric": "评论2026-11-27；Forms整体4.5 / 790评",
+        "category": "表单可访问性",
+        "signal": "商户称检测工具指出嵌套dialog及外层无可访问名称，并要求检查键盘焦点；表示主题设置无法修复应用生成结构。未复现，不将其诉求写成法律违规结论。",
+        "url": "https://apps.shopify.com/shopify-forms/reviews",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "近期具名故障主诉；未复现",
         "links": [
           [
-            "首单与续订运费规则",
-            "https://help.shopify.com/en/manual/products/purchase-options/subscriptions/considerations"
+            "原生弹窗设置",
+            "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/forms-app/settings/popup"
           ],
           [
-            "合同访问归属",
-            "https://community.shopify.dev/t/subscription-contracts-create-webhook-not-triggered-for-checkout-created-subscriptions/28167/15"
+            "W3C模式",
+            "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
           ]
         ],
-        "reviewedDate": "2026-11-04",
-        "reviewer": "Totem Eco",
+        "reviewedDate": "2026-11-27",
+        "reviewer": "Nature's Pure Edge",
         "rating": {
-          "value": 3.8,
-          "count": 929,
-          "scope": "应用整体，非单条星级；缓存页取读值",
-          "snapshotAt": "2026-11-29T01:21:01Z"
+          "value": 4.5,
+          "count": 790,
+          "scope": "应用整体，非单条星级；网页快照",
+          "snapshotAt": "2026-12-01T01:25:06Z"
         }
       },
       {
         "id": "P2",
-        "name": "Creativity for Hope：主题精选商品区块不能加购订阅",
+        "name": "K&K Kaubad：新商品翻译出现错译和拼写问题",
         "source": "Shopify App Store",
-        "metric": "评论2026-11-05；Subscriptions整体3.8 / 929评",
-        "category": "主题入口回归",
-        "signal": "商户报告Archer Commerce主题的Featured Product区块提示缺selling plan，而独立商品页正常。未复现；官方要求各商品表单正确传递所选计划。",
-        "url": "https://apps.shopify.com/shopify-subscriptions/reviews",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "近期具名故障主诉 + 官方实现要求",
+        "metric": "评论2026-10-31；Translate & Adapt整体4.4 / 1370评",
+        "category": "商品本地化验收",
+        "signal": "商户称暂停一段时间后翻译新商品，结果比此前差，怀疑更新造成问题。没有源文、译文和版本，不能确认回归原因；当前官方已提供地区有别的自动更新与人工保护。",
+        "url": "https://apps.shopify.com/translate-and-adapt/reviews?sort_by=newest",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "较早具名质量主诉；今日复核，未复现",
         "links": [
           [
-            "订阅主题集成",
-            "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/add-subscriptions-to-your-theme"
+            "当前翻译能力",
+            "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
           ],
           [
-            "多入口UX",
-            "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/subscription-ux-guidelines"
+            "10-27更新",
+            "https://changelog.shopify.com/posts/translate-adapt-us-can-update-auto-sync-translations-for-up-to-8-languages"
           ]
         ],
-        "reviewedDate": "2026-11-05",
-        "reviewer": "Creativity for Hope",
+        "reviewedDate": "2026-10-31",
+        "reviewer": "K&K Kaubad",
         "rating": {
-          "value": 3.8,
-          "count": 929,
-          "scope": "应用整体，非单条星级；缓存页取读值",
-          "snapshotAt": "2026-11-29T01:21:01Z"
+          "value": 4.4,
+          "count": 1370,
+          "scope": "应用整体，非单条星级；采用日期排序页值，默认页不同缓存曾为1373评",
+          "snapshotAt": "2026-12-01T01:25:06Z"
         }
       },
       {
         "id": "P3",
-        "name": "Van Der Schueren - Bouwen & Wonen：搜索返回无关商品",
+        "name": "STORE STARTRC：组合商品与免邮件数口径不一致",
         "source": "Shopify App Store",
-        "metric": "评论2026-11-21；Search & Discovery整体2.6 / 520评",
-        "category": "商品搜索相关性",
-        "signal": "商户称此前可用、现在出现大量无关结果。没有具体查询、商品目录或配置样本，不能归因于某次算法更新，也不能认定需要替换搜索引擎。",
-        "url": "https://apps.shopify.com/search-and-discovery/reviews",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "近期具名主诉；未复现",
-        "links": [],
-        "reviewedDate": "2026-11-21",
-        "reviewer": "Van Der Schueren - Bouwen & Wonen",
+        "metric": "评论2026-10-16；Bundles整体2.9 / 562评",
+        "category": "组合商品促销边界",
+        "signal": "商户称两件商品组成的bundle按一件计免邮门槛，同时按组件处理履约，造成额外成本。支持答复只是商户转述；历史反馈没有重现，不据此判定当前全平台规则。",
+        "url": "https://apps.shopify.com/shopify-bundles/reviews?sort_by=newest",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "历史具名主诉；作为候补线索",
+        "links": [
+          [
+            "当前官方边界",
+            "https://help.shopify.com/en/manual/products/bundles/eligibility-and-considerations"
+          ]
+        ],
+        "reviewedDate": "2026-10-16",
+        "reviewer": "STORE STARTRC",
         "rating": {
-          "value": 2.6,
-          "count": 520,
-          "scope": "应用整体，非单条星级；网页取读值",
-          "snapshotAt": "2026-11-29T01:21:01Z"
+          "value": 2.9,
+          "count": 562,
+          "scope": "应用整体，非单条星级；日期排序页快照",
+          "snapshotAt": "2026-12-01T01:25:06Z"
         }
       },
       {
         "id": "P4",
-        "name": "Agshin Rajabov：挽留建议缺相似历史结果的可见对照",
+        "name": "Dharit Gabani：PayPal异步事件边界难测",
         "source": "Product Hunt讨论",
-        "metric": "留言显示16h ago；保留相对时间",
-        "category": "客户成功决策复核",
-        "signal": "留言者希望在行动旁看到相似账户及干预结果，避免重复无效折扣。属于使用条件诉求，不是已证明的损失；作者已称追踪证据与结果。",
-        "url": "https://www.producthunt.com/products/retainiq-2",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "具名能力诉求 + 厂商现成能力；非付费承诺",
+        "metric": "留言9h ago；作者答复2h ago，保留相对时间",
+        "category": "支付集成异常场景",
+        "signal": "留言者自述前一晚遇到PayPal相关问题，询问异步投递、争议和重试；没有具体事故日志。作者答复已有定时重试与可控时钟，但PayPal争议模拟尚缺。",
+        "url": "https://www.producthunt.com/products/rystic",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "个人问题自述 + 作者功能边界；非付款承诺",
         "links": [
           [
-            "现有决策产品",
-            "https://www.retainiqplatform.com/"
+            "已有投递机制",
+            "https://www.rystic.ai/docs/webhooks"
+          ],
+          [
+            "PayPal文档",
+            "https://www.rystic.ai/docs/simulators/paypal"
+          ],
+          [
+            "PayPal原生模拟器",
+            "https://developer.paypal.com/api/rest/webhooks/simulator/"
           ]
         ],
-        "reviewer": "Agshin Rajabov"
+        "reviewer": "Dharit Gabani"
       },
       {
         "id": "P5",
-        "name": "renovate-preview作者：调配置要反复运行容器并读日志",
-        "source": "Show HN / 项目README",
-        "metric": "投稿2026-11-28T15:06:45Z；作者描述工作负担",
-        "category": "依赖维护与配置验收",
-        "signal": "作者维护多份Renovate配置，描述容器命令和JSON日志的调试负担，并已提供自己的预览工具。官方已有dry run；尚无独立客户采购证据。",
-        "url": "https://news.ycombinator.com/item?id=50678418",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "作者自建需求；与T3是同一主体",
-        "links": [
-          [
-            "作者原文（Algolia）",
-            "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D1795310250%2Ccreated_at_i%3C%3D1795915050&hitsPerPage=100"
-          ],
-          [
-            "现有工具",
-            "https://github.com/kwentine/renovate-preview/blob/main/README.md"
-          ],
-          [
-            "原生模式",
-            "https://docs.renovatebot.com/modules/platform/local/"
-          ]
-        ],
-        "reviewedDate": "2026-11-28",
-        "reviewer": "renovate-preview作者"
+        "name": "Robi Rohumaa：集成上线后的供应商API变更负担",
+        "source": "Product Hunt讨论",
+        "metric": "留言10h ago；厂商回应9h ago，保留相对时间",
+        "category": "客户定制集成维护",
+        "signal": "留言者描述手工做过多项集成，认为后续API变化最难处理；fastn答复已监测变更、提供前后对照并等待批准。没有维护工时或事故样本，新增价值须超过已有能力。",
+        "url": "https://www.producthunt.com/products/fastn-ai",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "具名工作负担自述 + 现成替代",
+        "links": [],
+        "reviewer": "Robi Rohumaa"
       },
       {
         "id": "P6",
-        "name": "JC：多款小应用的按工单计费压力",
+        "name": "Episode：页面编辑不回写Figma",
         "source": "Product Hunt讨论",
-        "metric": "留言显示3h ago；保留相对时间",
-        "category": "小产品客服成本",
-        "signal": "留言者称独自维护多款应用，支持高峰令按工单计费更难承担。无账单和金额；Superrelay已提供按产品与席位计费及免费迁移，不能据此另造低价客服台。",
-        "url": "https://www.producthunt.com/products/superrelay",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "个人费用负担自述；有现成替代",
+        "metric": "提问11h ago；作者答复9h ago，保留相对时间",
+        "category": "设计与上线交接",
+        "signal": "Leo Heo询问导入后编辑能否同步回Figma，作者明确不支持。是当前产品边界，不是已发生损失，也不证明双向同步值得付费。",
+        "url": "https://www.producthunt.com/products/episode-2",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "使用条件提问 + 厂商明确边界",
         "links": [],
-        "reviewer": "JC"
+        "reviewer": "Leo Heo；Peace Itimi答复"
       },
       {
         "id": "P7",
-        "name": "Dex：旧SQL到dbt缺专门迁移命令的作者答复",
+        "name": "Adject：不能直接从网站URL建立目录",
         "source": "Product Hunt讨论",
-        "metric": "厂商答复显示12h ago；问题不是已发生事故",
-        "category": "旧分析模型迁移",
-        "signal": "作者面对旧SQL问题表示可能尚无专门迁移命令；同页已提供连接推断、语义声明和维护能力。保留作者不确定口径，未独立检验全部命令或客户付费意愿。",
-        "url": "https://www.producthunt.com/products/dex-by-exmergo",
-        "snapshotAt": "2026-11-29T01:21:01Z",
-        "evidenceType": "厂商答复；提问不算需求验证",
+        "metric": "提问及作者答复14h ago，保留相对时间",
+        "category": "目录迁移入口",
+        "signal": "Rajat Gupta询问网站生成目录，作者表示目前不支持并推荐现成CSV导入。没有证据说明正常导出不能满足需要；不据此推荐抓取受限网站。",
+        "url": "https://www.producthunt.com/products/adject",
+        "snapshotAt": "2026-12-01T01:25:06Z",
+        "evidenceType": "使用条件提问 + 厂商边界；已有替代",
         "links": [],
-        "reviewer": "Marco Ciavarella（作者答复）"
+        "reviewer": "Rajat Gupta；Saljug Mahmudlu答复"
       }
     ]
   },
   "opportunities": [
     {
       "rank": "01",
-      "title": "订阅减量后的运费差异核对单",
-      "category": "电商订阅运营",
-      "score": 68,
-      "thesis": "在续订前核对客户已承诺价格、当前合同和店铺政策，先确认哪些差异真会形成商户损失。",
-      "buyer": "使用者为订阅运营；拟付款人为使用Shopify原生订阅、近期频繁改数量的小型实物品牌负责人。尚未访谈。",
-      "wedge": "一店、20份由商户主动整理并脱敏的合同与续订记录；对照原承诺、商品金额、运费与下次日期，交付差异及unknown清单，由商户裁决。先用表格，不依赖第三方跨应用读取合同。",
-      "proof": [
-        "P1是一家商户的重复费用损失主诉，尚无账单或独立复现；不把其声称的支持答复当官方确认。",
-        "官方合同权限限于所属应用，且已有合同管理与计算能力；L1仅提供相邻的风险排序思路，不证明电商运费需求。"
-      ],
-      "risk": "现行免运费门槛未必适用于已有承诺；可能是合理的合同价格而非可追回漏收。样本难以持续取得、平台原生修复或人工成本都可能消灭价值。",
-      "sources": [
-        [
-          "商户主诉",
-          "https://apps.shopify.com/shopify-subscriptions/reviews"
-        ],
-        [
-          "续订规则",
-          "https://help.shopify.com/en/manual/products/purchase-options/subscriptions/considerations"
-        ],
-        [
-          "合同归属答复",
-          "https://community.shopify.dev/t/subscription-contracts-create-webhook-not-triggered-for-checkout-created-subscriptions/28167/15"
-        ],
-        [
-          "当前合同API",
-          "https://shopify.dev/docs/api/admin-graphql/latest/objects/SubscriptionContract"
-        ],
-        [
-          "已有计算与提交能力",
-          "https://shopify.dev/docs/apps/build/purchase-options/subscriptions/contracts"
-        ],
-        [
-          "相邻风险排序供给",
-          "https://www.producthunt.com/products/retainiq-2"
-        ]
-      ],
-      "scoreBreakdown": {
-        "demand": 18,
-        "buyer": 18,
-        "crossSource": 9,
-        "validation": 12,
-        "distribution": 7,
-        "defensibility": 4
-      },
-      "scoreRationale": "有具体触发点和损失主诉，但仅一位商户且存在价格解释及接口约束，需求18/30；跨源主要约束实现。",
-      "experiment": "两周拟访谈3家订阅品牌；先对一家20份历史样本核对，再由其在下一次续订前手工提供一次样本。衡量可解释差异、漏报、复核分钟和一次付费试交付。",
-      "stop": "没有合法且稳定的样本、差异均为已承诺价格，或核对服务费用高于商户认可的可避免损失时停止。",
-      "distribution": "从公开Shopify订阅品牌及实施服务商案例筛前20家，先找实际改量且愿展示一次账单核对的团队。",
-      "defensibility": "经商户确认的合同例外、变化时间线和验收样本；通用阈值报警器容易替代。",
-      "capitalIntensity": "低；人工核对起步。支付接管与完整订阅平台不在两周范围",
-      "status": "未验证假设"
-    },
-    {
-      "rank": "02",
-      "title": "订阅商品多入口加购回归包",
-      "category": "Shopify主题实施",
+      "title": "Shopify弹窗交互的复现与复测包",
+      "category": "电商前端验收",
       "score": 67,
-      "thesis": "把一个主题中商品页、精选区块和快速查看的订阅行为做成可复验的交付标准。",
-      "buyer": "使用者为主题实施人员；拟付款人为维护多个Shopify订阅店铺的小型建站服务商负责人。",
-      "wedge": "一个已获客户授权的预览主题、两个变体、三个购买入口；核对计划选择、购物车中的计划与费用展示，交付失败步骤和复测记录。使用测试环境，由现有主题维护方处理修复。",
+      "thesis": "在一次表单或主题更新后，把可访问名称、键盘焦点和关闭返回路径变成服务商能签收的证据。",
+      "buyer": "使用者为主题实施工程师；拟付款人为维护多个Shopify店铺的小型建站服务商负责人。尚未访谈。",
+      "wedge": "一家授权预览店、一个Forms弹窗、桌面与移动两种视口；检查打开、Tab遍历、Escape关闭和焦点返回，交付步骤、DOM证据及修复后复测。平台生成结构无法改动时提交复现包，由客户决定配置替代。",
       "proof": [
-        "P2指出同一商品在不同入口表现不同，但尚未复现，不能断定是Shopify后台故障。",
-        "官方已有selling plan集成教程，G7/G10提供调试和浏览器工具；机会只在服务商的客户特定验收，不是再造订阅组件。"
+        "P1是11-27一位商户的具体故障主诉，未复现，也没有已量化订单损失。",
+        "W3C提供交互参照，T3/G7是实施工具供给；这些不是独立客户需求，平台已有原生显示与行为设置。"
       ],
-      "risk": "单次修复可能很容易，持续购买回归服务的意愿未知；预览环境与实际结账配置差异可能造成漏报。",
+      "risk": "问题可能由平台统一修复；单次排错不足以形成续费，第三方也可能无权修改生成结构。交付范围只覆盖所测交互。",
       "sources": [
         [
-          "具体入口主诉",
-          "https://apps.shopify.com/shopify-subscriptions/reviews"
+          "原始主诉",
+          "https://apps.shopify.com/shopify-forms/reviews"
         ],
         [
-          "官方集成",
-          "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/add-subscriptions-to-your-theme"
+          "原生设置",
+          "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/forms-app/settings/popup"
         ],
         [
-          "多入口设计要求",
-          "https://shopify.dev/docs/storefronts/themes/pricing-payments/subscriptions/subscription-ux-guidelines"
+          "交互参照",
+          "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/"
         ],
         [
-          "调试供给",
+          "静态工具",
+          "https://github.com/AntonioCardenas/unmistakable/blob/main/README.md"
+        ],
+        [
+          "调试工具",
           "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-        ],
-        [
-          "自动化供给",
-          "https://github.com/vercel-labs/agent-browser"
         ]
       ],
       "scoreBreakdown": {
         "demand": 17,
         "buyer": 18,
-        "crossSource": 10,
+        "crossSource": 11,
         "validation": 12,
         "distribution": 6,
+        "defensibility": 3
+      },
+      "scoreRationale": "具体近期触发点支持17/30需求分；没有损失量化、复现或付款，工具和修复路径又容易替代，防御仅3/10。",
+      "experiment": "两周拟访谈3家有维护合同的服务商；选一家店做两视口、四个交互步骤，记录复现率和排查分钟。验收标准是客户能独立重现及确认复测结果，并愿为一次交付付款。",
+      "stop": "平台现成配置已解决且没有重复改版、拿不到授权预览店，或客户只愿免费排错时停止。",
+      "distribution": "拟从公开Shopify主题实施案例筛前20家服务商，优先维护表单和订阅品牌页面者；尚未联系。",
+      "defensibility": "客户确认的主题、组件及版本回归记录；通用扫描器本身不构成壁垒。",
+      "capitalIntensity": "低；实施与验收服务，不开发整套表单平台",
+      "status": "未验证假设"
+    },
+    {
+      "rank": "02",
+      "title": "PayPal异常事件的状态核对验收包",
+      "category": "支付集成测试",
+      "score": 65,
+      "thesis": "对一个现有支付集成，核对重复、迟到及缺失事件后的内部订单状态，先找到现有测试没有覆盖的具体路径。",
+      "buyer": "使用者为支付集成工程师；拟付款人为维护PayPal结账的小型SaaS或电商实施团队技术负责人。没有确认买家。",
+      "wedge": "一个客户自有接收器、十个脱敏或合成事件场景，比较接收记录、处理次数和业务状态。先离线回放；需要验签时由客户在官方sandbox补证，mock不能冒充端到端验签通过。",
+      "proof": [
+        "P4只有一次未给日志的问题自述；L4作者明确PayPal争议模拟仍有缺口，但重试已支持。",
+        "PayPal原生模拟器已有mock事件；官方区分mock与sandbox验证，L5又说明模式检查不能代替审计。新增交付须服务客户业务状态。"
+      ],
+      "risk": "客户自己的测试与原生sandbox可能足够；模拟覆盖不足或错误预期会制造信心。争议的完整生命周期未核实，先列unknown而非承诺全覆盖。",
+      "sources": [
+        [
+          "问题及厂商答复",
+          "https://www.producthunt.com/products/rystic"
+        ],
+        [
+          "已有投递能力",
+          "https://www.rystic.ai/docs/webhooks"
+        ],
+        [
+          "原生mock边界",
+          "https://developer.paypal.com/api/rest/webhooks/simulator/"
+        ],
+        [
+          "原生sandbox流程",
+          "https://developer.paypal.com/api/rest/webhooks/rest/"
+        ],
+        [
+          "静态检查边界",
+          "https://www.producthunt.com/products/sigship"
+        ]
+      ],
+      "scoreBreakdown": {
+        "demand": 15,
+        "buyer": 18,
+        "crossSource": 11,
+        "validation": 12,
+        "distribution": 5,
         "defensibility": 4
       },
-      "scoreRationale": "故障触发与付款角色清晰、两周可交付，但一条主诉和现成教程限制需求与防御分。",
-      "experiment": "拟访谈3家主题服务商，选一家预览店完成2变体×3入口矩阵，记录人工耗时、阻断错误和修复后复测；要求为验收包付费，而非只接受免费排错。",
-      "stop": "原主题升级即解决且无反复改版、商户不愿提供预览环境，或验收不比其现有检查更省时则停止。",
-      "distribution": "从公开主题定制与订阅商城案例筛前20家服务商，优先有维护合同者。",
-      "defensibility": "主题版本、组件组合及真实变更的回归案例；浏览器脚本本身不构成壁垒。",
-      "capitalIntensity": "低；测试与实施服务，无需接管商户支付",
+      "scoreRationale": "问题具体但无账单或事故样本，需求15/30；买家与有限验收清晰，仍须先拿到真实触发点。",
+      "experiment": "两周拟找3个已有PayPal集成的团队，获得一家授权测试材料。用10个场景核对一次处理、内部状态与未决项；客户确认预期并为报告付费才继续。仅测试环境，无真实扣款。",
+      "stop": "没有实际接收器或人工确认的预期状态、原有测试已覆盖全部场景，或需生产资金才能演示价值时停止。",
+      "distribution": "拟从公开支付集成案例筛前20家SaaS和实施商，先找负责故障排查的人。",
+      "defensibility": "客户确认的异常状态、处理幂等约束及跨版本回归样本；通用webhook生成器已有替代。",
+      "capitalIntensity": "低；有限测试服务。托管真实资金和完整支付平台不在范围",
       "status": "未验证假设"
     },
     {
       "rank": "03",
-      "title": "Renovate共享配置的变更前后对照报告",
-      "category": "开发工具实施",
-      "score": 61,
-      "thesis": "帮助维护多仓库配置的人确认一次规则调整到底改变了哪些候选升级与预期分组。",
-      "buyer": "使用者为依赖维护工程师；拟付款人为维护共享Renovate预设的小型软件团队技术负责人或外包运维负责人。",
-      "wedge": "一个预设、三个客户授权的仓库快照，对照调整前后的依赖发现、候选版本和分组；明确哪些结果只来自本地lookup、哪些需要客户授权的远程dry run。",
+      "title": "客户定制连接器的升级前后验收单",
+      "category": "B2B SaaS集成维护",
+      "score": 62,
+      "thesis": "供应商API变更时，保留一个客户分支的字段映射、过滤条件和副作用清单，供负责人批准修复。",
+      "buyer": "使用者为集成维护工程师；拟付款人为已经维护客户定制连接器的小型SaaS技术负责人或实施服务商。",
+      "wedge": "一个连接器、三个获授权的配置变体、十个去标识事件；比较修复前后的输出字段、丢弃记录及调用意图，交付差异和未知项，由客户批准。先用离线fixtures。",
       "proof": [
-        "T3与P5来自同一位作者，已经自行解决命令和日志整理负担，不能算两位付费买家。",
-        "官方本地模式已有dry run，但不做前后比较且有预设与分支限制；G1是CI可靠性的相邻供给，不是此服务采购证明。"
+        "P5是个人维护负担自述，未提供具体时长；L2已经提供客户版本、检查与审批。",
+        "T1展示可记录的回归工具；M1的调查是集成障碍背景，不能算该类服务的订单。"
       ],
-      "risk": "现有工具加一段diff可能足够；本地模式与远程平台语义不同，错误展示PR效果反而误导客户。",
+      "risk": "fastn或原有集成平台已经覆盖足够检查；录制样本不能代表全量行为，客户定制数据难以获得。",
       "sources": [
         [
-          "作者负担与现成工具",
-          "https://github.com/kwentine/renovate-preview/blob/main/README.md"
+          "维护负担与已有能力",
+          "https://www.producthunt.com/products/fastn-ai"
         ],
         [
-          "官方本地边界",
-          "https://docs.renovatebot.com/modules/platform/local/"
+          "回归工具",
+          "https://github.com/satchmakua/gatecheck/blob/main/README.md"
         ],
         [
-          "官方dry run",
-          "https://docs.renovatebot.com/self-hosted-configuration/#dryrun"
+          "原始采购调查",
+          "https://www.madrona.com/harnessing-enterprise-value-roi-of-ai/"
         ],
         [
-          "相邻可靠性供给",
-          "https://github.com/Tracer-Cloud/opensre"
+          "近期访谈",
+          "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/"
         ]
       ],
       "scoreBreakdown": {
         "demand": 13,
         "buyer": 17,
-        "crossSource": 9,
-        "validation": 13,
-        "distribution": 6,
-        "defensibility": 3
-      },
-      "scoreRationale": "工作负担具体、买家可定位，但只有作者自述；工具供给成熟，防御性仅3/10。",
-      "experiment": "拟访谈3个维护共享预设的团队，对一家最近一次真实配置变更做三个仓库的离线对照，由维护者标注误差与节省分钟，争取一次付费交付。",
-      "stop": "只需安装免费预览工具、没有跨仓库规则复用，或无法区分本地与远程模式的结论时停止。",
-      "distribution": "从公开共享Renovate配置及依赖维护案例筛前20个团队，联系已有维护职责的负责人。",
-      "defensibility": "客户自己的期望升级集合、例外与历史配置回归样本；输出表格本身易复制。",
-      "capitalIntensity": "低；配置检查服务，不代合并依赖更新",
-      "status": "未验证假设"
-    },
-    {
-      "rank": "04",
-      "title": "续费干预的历史结果对照卡",
-      "category": "B2B客户成功运营",
-      "score": 58,
-      "thesis": "在再次给折扣前，让负责人看清相似账户过去做过什么、后来是否付款，以及哪些结果仍未知。",
-      "buyer": "使用者为客户成功或RevOps人员；拟付款人为已有续费跟进流程的小型B2B SaaS负责人。",
-      "wedge": "一家团队、20次已结束续费跟进、一个动作类型；用客户授权的CRM与付款摘录形成事实卡，人工复核账户关联，区分付款、退款、未到期和未知。",
-      "proof": [
-        "P4只是使用条件诉求；L1作者明确已追踪结果，因此不能声称市场缺少结果记录。",
-        "L3和T2分别展示数据观察与判定的边界；它们只能启发证据格式，未独立证实折扣无效或改善留存。"
-      ],
-      "risk": "原有CRM或RetainIQ配置可能已足够；相似账户选择有偏差，历史相关性不能证明干预的因果效果，少量样本尤其容易误导。",
-      "sources": [
-        [
-          "历史结果诉求及厂商回应",
-          "https://www.producthunt.com/products/retainiq-2"
-        ],
-        [
-          "现有产品与示例边界",
-          "https://www.retainiqplatform.com/"
-        ],
-        [
-          "数据观察供给",
-          "https://www.producthunt.com/products/dex-by-exmergo"
-        ],
-        [
-          "判定限制",
-          "https://github.com/beastrog/aethens/blob/main/README.md"
-        ]
-      ],
-      "scoreBreakdown": {
-        "demand": 11,
-        "buyer": 16,
-        "crossSource": 10,
+        "crossSource": 11,
         "validation": 12,
         "distribution": 5,
         "defensibility": 4
       },
-      "scoreRationale": "只有一项能力诉求，没有客户损失或付款；需求11/30。先卖一次整理，不开发新推荐模型。",
-      "experiment": "拟访谈3个有现成续费流程的团队；对一家整理20次历史行动，由客户成功与财务共同抽查身份、动作和结果，检验是否改变下一次人工决策并愿意付费。",
-      "stop": "没有可靠账户映射、原产品已能直接导出满意的对照，或团队要求以20条样本证明收入提升时停止。",
-      "distribution": "从公开SaaS客户成功、续费运营案例筛前20家，优先已有CRM和付款记录者。",
-      "defensibility": "客户确认的动作分类、结果口径与例外记录；不以通用模型调用作为防御性。",
-      "capitalIntensity": "低；授权材料整理与复核服务",
+      "scoreRationale": "需求13/30来自一个具名经历；跨源支持实施及背景，不为同一厂商多页面重复加分。",
+      "experiment": "两周拟访谈3家维护定制集成的团队；只选已排期的一次API升级，三份配置各回放10个事件。让维护者标记误差、额外发现和节省时间，检验一次付费交付。",
+      "stop": "没有近期升级、现成平台直接给出满意证据，或客户无法确认输出语义时停止。",
+      "distribution": "拟从公开CRM、ERP集成项目及实施商案例筛前20家，优先已经有维护预算者。",
+      "defensibility": "客户特定的映射规则与版本行为历史；通用diff与批准按钮易替代。",
+      "capitalIntensity": "低；连接器验收服务，不建通用集成平台",
+      "status": "未验证假设"
+    },
+    {
+      "rank": "04",
+      "title": "新品多语言目录的关键属性复核",
+      "category": "跨境商品运营",
+      "score": 60,
+      "thesis": "在一批新品发布前，将原始规格、品牌术语与目标语言文本逐项对照，由商品负责人裁决关键差异。",
+      "buyer": "使用者为商品运营及目标语言审稿人；拟付款人为已有多语言店铺的小型跨境品牌负责人。",
+      "wedge": "一店、20个新品SKU、一个目标语言；使用商户授权导出和已批准术语表，对尺寸、材质、数量及名称作有限核对，交付原文、译文、依据与待确认项，不自动覆盖人工译文。",
+      "proof": [
+        "P2是10-31错译和拼写主诉，缺原文，未证明关键数值受损；不能归因于具体更新。",
+        "L3已做商品属性建议和批准；Shopify已有自动更新且保护人工翻译。机会只在客户的验收标准。"
+      ],
+      "risk": "原生翻译加人工审稿已足够；没有正确源规格就无法裁决，语言专业成本可能高于可收费用。",
+      "sources": [
+        [
+          "质量主诉",
+          "https://apps.shopify.com/translate-and-adapt/reviews?sort_by=newest"
+        ],
+        [
+          "原生现状",
+          "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
+        ],
+        [
+          "更新记录",
+          "https://changelog.shopify.com/posts/translate-adapt-us-can-update-auto-sync-translations-for-up-to-8-languages"
+        ],
+        [
+          "目录生成供给",
+          "https://www.producthunt.com/products/adject"
+        ]
+      ],
+      "scoreBreakdown": {
+        "demand": 12,
+        "buyer": 17,
+        "crossSource": 9,
+        "validation": 12,
+        "distribution": 6,
+        "defensibility": 4
+      },
+      "scoreRationale": "较早单条反馈把需求压到12/30；MVP可交付但买家付款尚未确认。新工具发布不等于新增痛点。",
+      "experiment": "两周拟访谈3家有新品批次的品牌；一家提供20个SKU及一位业务审稿人后，先核对现成工具输出，记录确实会阻断发布的错项和复核分钟，争取一次付费。",
+      "stop": "拿不到可信源规格或目标语言裁决、没有重要差异，或服务只是在重复现成审稿时停止。",
+      "distribution": "拟从公开多语言独立站及本地化服务案例筛前20家，优先有定期新品发布的品牌。",
+      "defensibility": "商户批准的术语、属性约束及错误样本；另一套泛用翻译模型不构成壁垒。",
+      "capitalIntensity": "低；授权文件复核，无需训练模型或抓取受限网站",
       "status": "未验证假设"
     },
     {
       "rank": "05",
-      "title": "已决定迁移的单条Pipedream流程验收包",
-      "category": "工作流迁移实施",
-      "score": 53,
-      "thesis": "在客户已有迁移计划时，把一条关键流程的输入、依赖和效果做成双方可签收的对照材料。",
-      "buyer": "使用者为集成工程师；拟付款人为承担客户工作流迁移的小型实施服务商项目负责人。没有直接需求访谈。",
-      "wedge": "一个客户合法导出、一个触发器、一个目标运行环境；先列缺失依赖，再用十个合成或脱敏事件和HTTP fixtures离线比较业务效果，不调用真实支付或生产API。",
+      "title": "客户现有边缘设备的单任务选型报告",
+      "category": "端侧AI工程服务",
+      "score": 49,
+      "thesis": "为已经有设备和任务的团队，区分模型运行速度、任务正确率与发布回退条件，再决定是否更换模型。",
+      "buyer": "使用者为嵌入式或端侧ML工程师；拟付款人为已有边缘设备项目的小型方案商技术负责人。当前没有独立需求证据。",
+      "wedge": "客户借用的一块现有板卡、一个非安全关键任务、两个候选模型；冻结运行时和输入，分别记录端到端耗时、任务结果及失败，形成可复测选择表。没有实物设备则只访谈。",
       "proof": [
-        "T1提供新发布的静态审计与回放展示，但仅覆盖录制场景；没有独立迁移客户证据，也未确认所有Pipedream导出版本。",
-        "P6是客服费用压力，L4已有免费客服迁移；它们只说明迁移动机与竞争背景，不能当作Pipedream客户流失证据。"
+        "T5作者明确测量范围，未覆盖准确率和功耗；T4是发布管理且演示采用模拟设备，二者不是同一项实测。",
+        "G2与M5提供推理和本地部署背景，没有证明某芯片兼容或客户已采购；中国硬件融资不计需求分。"
       ],
-      "risk": "客户未必有迁移预算；导出省略依赖、异步副作用或未覆盖路径会令有限回放产生错觉。供应商或原实施方可能免费完成。",
+      "risk": "需要客户设备、合法模型和标注样本；框架适配不确定，单板实验不能代表热稳态、功耗或完整机群。",
       "sources": [
         [
-          "静态审计与回放边界",
-          "https://unplugflow.vercel.app/"
+          "测量工具与边界",
+          "https://github.com/anguoyang/rk-bench/blob/main/README.md"
         ],
         [
-          "相邻费用与免费迁移反证",
-          "https://www.producthunt.com/products/superrelay"
+          "分批发布供给",
+          "https://fleetml.dev/"
         ],
         [
-          "本地工作流供给",
-          "https://github.com/n8n-io/nod"
-        ]
-      ],
-      "scoreBreakdown": {
-        "demand": 7,
-        "buyer": 15,
-        "crossSource": 10,
-        "validation": 11,
-        "distribution": 5,
-        "defensibility": 5
-      },
-      "scoreRationale": "主要是供给共振，需求仅7/30；只有客户已批准迁移且愿付验收费用才进入实验。",
-      "experiment": "拟访谈3家集成服务商，须先拿到一家真实迁移任务；用10个离线场景比较重复请求、错误返回和缺字段，客户逐项签收，记录仍未覆盖的行为。",
-      "stop": "没有已经决定的迁移、拿不到授权导出与预期结果、现成迁移服务足够，或需要触达真实资金才可验证时停止。",
-      "distribution": "从公开Pipedream与工作流迁移案例筛前20家服务商，不从客服价格抱怨推算潜客规模。",
-      "defensibility": "客户确认的事件、效果约束和版本变化记录；静态ZIP分析器已有现成供给。",
-      "capitalIntensity": "低至中；离线验收可轻起步，完整多平台迁移产品范围过大",
-      "status": "未验证假设"
-    },
-    {
-      "rank": "06",
-      "title": "小批编码任务的判题器独立复核",
-      "category": "评测数据质量服务",
-      "score": 50,
-      "thesis": "在客户花费评测或训练预算前，先核对小批任务的测试是否能区分已知正确与错误结果。",
-      "buyer": "使用者为评测工程师；拟付款人为已维护私有Python编码任务集的小型模型或代理团队技术负责人。当前没有直接买家证据。",
-      "wedge": "十个授权Python任务、人工确认的正反例；在客户许可环境中借助现成工具检查基准解、顺序依赖及弱断言，交付复现记录和需人工裁决项。",
-      "proof": [
-        "T2明确只覆盖部分任务类型且发现依赖预算与标注；工具发布不等于企业愿意外包审核。",
-        "L3展示语义与运行证据工具，M5主张把工作流变成评估，属于相邻供给和投资命题；P3搜索抱怨也不是Python评测采购证据。"
-      ],
-      "risk": "客户任务保密、标签本身可能错误，且现成工具可自行运行；无发现不能保证评测完备或没有作弊路径。",
-      "sources": [
-        [
-          "工具与限制",
-          "https://github.com/beastrog/aethens/blob/main/README.md"
-        ],
-        [
-          "语义检查供给",
-          "https://www.producthunt.com/products/dex-by-exmergo"
+          "推理工具",
+          "https://github.com/openvinotoolkit/openvino"
         ],
         [
           "投资命题",
@@ -1364,19 +1314,62 @@
         ]
       ],
       "scoreBreakdown": {
-        "demand": 5,
-        "buyer": 14,
-        "crossSource": 11,
-        "validation": 11,
+        "demand": 6,
+        "buyer": 15,
+        "crossSource": 10,
+        "validation": 10,
         "distribution": 4,
-        "defensibility": 5
+        "defensibility": 4
       },
-      "scoreRationale": "供给与投资观点较强、直接需求缺失，需求仅5/30，排在访谈候补末位。",
-      "experiment": "只访谈已有任务集和预算负责人的3个团队；一家愿意提供授权样本后，复核10题，记录可复现误判、人工裁决时间和付费意愿，不扩大到完整安全认证。",
-      "stop": "客户只需要免费安装、无法提供人工裁决标签，或两周内不能获得合法任务样本时停止。",
-      "distribution": "从公开评测基础设施和任务数据集维护案例筛前20个团队；优先实际拥有任务集者。",
-      "defensibility": "客户批准的正反例、判题差异和跨版本回归集；通用扫描器已有竞争。",
-      "capitalIntensity": "低至中；小批审阅服务。自建大规模训练数据工厂与算力平台属高资本",
+      "scoreRationale": "主要是供给共振，需求仅6/30；有设备和任务才进入实验，不能因资本热度抬分。",
+      "experiment": "两周拟访谈3家已有板卡的方案商；一家提供设备和20个已标注输入后，测两个候选的重复运行并单列失败。以客户能复跑和愿支付工程费为验收，不采纳厂商速度榜作结果。",
+      "stop": "需要先买机群、无法借设备、没有任务标签，或要求两周交付安全关键认证时停止。",
+      "distribution": "拟从公开边缘计算集成项目及开发板方案案例筛前20家；优先已有项目负责人者。",
+      "defensibility": "特定设备、运行时及任务版本的复测集；通用排行榜是现成供给。",
+      "capitalIntensity": "低至中，前提是客户提供设备；自研芯片、模型训练及整机量产为高资本并排除",
+      "status": "未验证假设"
+    },
+    {
+      "rank": "06",
+      "title": "微前端页面切换后的资源残留复现包",
+      "category": "前端性能诊断",
+      "score": 47,
+      "thesis": "针对已经报告长时间使用变慢的应用，把一条跨容器切换路径变成可重复诊断记录。",
+      "buyer": "使用者为前端平台工程师；拟付款人为维护多微前端的小型B2B软件团队技术负责人。本期没有客户主诉。",
+      "wedge": "客户授权测试环境、一个主应用与一个远程模块；重复挂载和卸载，记录监听器、DOM保留及内存趋势，比较客户修复前后。交付复现步骤，不自动向生产热修补。",
+      "proof": [
+        "T2提供跨容器诊断和CI工具，但宣传演示不是客户事故或性能证明。",
+        "G7提供浏览器调试；T3/G10是相邻静态质量供给，不能作为内存问题的第二份需求证据。"
+      ],
+      "risk": "可能只是正常缓存或垃圾回收波动；现有DevTools足以定位，客户未必愿意外包一次排查。",
+      "sources": [
+        [
+          "运行时工具",
+          "https://federationpulse.monryte.com/"
+        ],
+        [
+          "浏览器调试",
+          "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        ],
+        [
+          "静态检查",
+          "https://github.com/AntonioCardenas/unmistakable/blob/main/README.md"
+        ]
+      ],
+      "scoreBreakdown": {
+        "demand": 3,
+        "buyer": 15,
+        "crossSource": 9,
+        "validation": 12,
+        "distribution": 4,
+        "defensibility": 4
+      },
+      "scoreRationale": "无独立买家或损失，需求仅3/30，作为访谈候补。有限路径两周可验证，但没有理由先建平台。",
+      "experiment": "拟先访谈3家已经使用微前端的团队；只有一家能提供变慢路径才重复30轮挂卸载并对照基线，由客户确认残留归属与修复效果，测试一次付费排查。",
+      "stop": "无人提供可复现路径、残留属预期缓存，或客户自身工具已解决时停止。",
+      "distribution": "拟从公开Module Federation及Single-SPA实施案例筛前20个团队；不把工具作者当已付费客户。",
+      "defensibility": "客户确认的组件生命周期与问题回归样本；单次堆快照报告易复制。",
+      "capitalIntensity": "低；诊断服务。完整浏览器性能平台不在范围",
       "status": "未验证假设"
     }
   ]
