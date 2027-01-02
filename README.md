@@ -34,6 +34,7 @@ journalctl -u startup-radar-update.service
 
 ## Reports
 
+- [2027-01-02 Startup Radar 创业机会日报](docs/startup_radar_2027-01-02_zh.md)
 - [2026-12-31 Startup Radar 创业机会日报](docs/startup_radar_2026-12-31_zh.md)
 - [2026-12-30 Startup Radar 创业机会日报](docs/startup_radar_2026-12-30_zh.md)
 - [2026-12-29 Startup Radar 创业机会日报](docs/startup_radar_2026-12-29_zh.md)
